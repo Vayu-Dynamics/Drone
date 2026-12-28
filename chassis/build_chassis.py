@@ -933,6 +933,10 @@ def build_and_export(config_path: str | Path, out_dir: str | Path | None = None)
     for stl_name, wp in stl_map.items():
         exporters.export(wp, str(target_out / stl_name), tolerance=0.05, angularTolerance=0.1)
 
+    # Also export combined full-assembly STL for quick 3D preview / inspection
+    combined = cq.Compound.makeCompound([info["solid"].val() for info in parts.values()])
+    exporters.export(combined, str(target_out / "chassis_assembly.stl"), tolerance=0.05, angularTolerance=0.1)
+
     rendered_previews = _render_previews(parts, keepouts, target_out)
     _write_reports(cfg, check_results, cg_note, rendered_previews, target_out)
 
