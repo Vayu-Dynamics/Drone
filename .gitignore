@@ -1,0 +1,13 @@
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Nested third-party MCP clone (install separately via git clone)
+solidworks-mcp/
+
+# OS files
+.DS_Store
+Thumbs.db

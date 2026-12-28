@@ -1,0 +1,200 @@
+# Parametric Quadcopter Chassis Configuration (Single Source of Truth)
+# All linear dimensions in millimetres (mm), masses in grams (g), densities in g/cm^3.
+
+project:
+  name: "Vayu 5-inch True-X Quadcopter Chassis"
+  units: "mm"
+
+geometry:
+  # Core True-X layout
+  prop_diameter_mm: 127.0              # 5-inch propeller
+  prop_thickness_mm: 10.0              # KEEPOUT_PROP disc thickness
+  motor_to_motor_diagonal_mm: 225.0    # diagonal distance between opposite motor shafts
+
+  # Plates (realistic 5-inch CFRP thicknesses)
+  bottom_plate_thickness_mm: 2.5       # configurable 2.5-3.0 mm
+  clamp_plate_thickness_mm: 2.0        # lower double-shear arm-clamp / sandwich plate
+  top_plate_thickness_mm: 2.0          # lightweight top plate (no cantilevered tail)
+  top_plate_length_mm: 90.0            # X extent of top plate (clears 5" props by >= 5 mm)
+  top_plate_width_mm: 46.0             # Y extent of top plate
+  top_plate_corner_radius_mm: 10.0     # tangent analytic arc corner radius
+  plate_inner_fillet_mm: 2.5           # >= 2.0 mm required on all internal corners
+
+  # Stack & secondary PCB mounting patterns (M3)
+  stack_primary_pattern_mm: 30.5       # 30.5 x 30.5 mm M3
+  stack_secondary_pattern_mm: 20.0     # 20 x 20 mm M3
+  m3_clearance_hole_mm: 3.2            # nominal M3 clearance hole on CFRP/Al plates
+
+  # Companion computer carrier plate (Raspberry Pi 5: 58 x 49 mm mounting pattern)
+  companion_mount_x_mm: 58.0
+  companion_mount_y_mm: 49.0
+  companion_carrier_thickness_mm: 2.0  # dedicated isolated carrier plate beneath clamp plate
+
+  # Arms (4 separate replaceable CFRP arms, double-shear clamped between bottom & clamp plates)
+  arm_thickness_mm: 5.0
+  arm_root_start_r_mm: 39.0            # keyed flat inner radial start along 45 deg axis
+  arm_root_end_r_mm: 68.0
+  arm_root_width_mm: 22.0
+  arm_beam_width_mm: 18.0
+  arm_bolt_positions_r_mm: [48.0, 62.0]  # 2x M3 bolts in double shear
+  arm_motor_pad_radius_mm: 20.0        # ensures >= 2*d edge distance for 19x19 M3 pattern
+  arm_corner_fillet_mm: 3.0
+  motor_pattern_inner_mm: 16.0         # 16 x 16 mm M3
+  motor_pattern_outer_mm: 19.0         # 19 x 19 mm M3
+  motor_center_hole_mm: 6.0            # 6 mm centre clearance hole
+
+  # Standoffs (aluminium tubular, threads omitted; matched identically on bottom & top plates)
+  standoff_height_mm: 30.0
+  standoff_od_mm: 6.0
+  standoff_id_mm: 3.2
+  standoff_positions_xy_mm:
+    - [24.5, 15.0]
+    - [24.5, -15.0]
+    - [-24.5, 15.0]
+    - [-24.5, -15.0]
+
+  # Battery & raised TPU/PETG battery riser (clears prop plane Z=30..40 vertically by >= 5 mm)
+  battery:
+    length_mm: 105.0                   # X
+    width_mm: 38.0                     # Y
+    height_mm: 30.0                    # Z
+    margin_mm: 3.0                     # keep-out margin around exposed faces
+    cable_exit_extra_mm: 8.0           # extra rear (-X) length in KEEPOUT_BATTERY for XT60/lead exit
+    x_offset_mm: 0.0                   # adjustable to balance CG within +/- 5 mm in X
+    y_offset_mm: 0.0                   # adjustable to balance CG within +/- 5 mm in Y
+    riser_height_mm: 10.6              # bottom(2.5)+standoff(30)+top(2.0)+riser(10.6)=45.1 (5.1 mm above prop top)
+    riser_wall_mm: 3.0
+    strap_slot_length_mm: 22.0         # along Y for 20 mm wide battery strap (rounded ends)
+    strap_slot_width_mm: 3.5           # along X
+    strap_slot_x_positions_mm: [-30.0, 30.0]  # symmetric about X=0, 60 mm spacing (within 56-64 mm)
+
+  # Keep-out volumes & electronics envelopes
+  stack_keepout:
+    width_x_mm: 36.0
+    width_y_mm: 36.0
+    height_z_mm: 25.0
+    connector_margin_mm: 2.0           # extra XY clearance for connectors/wires
+    connector_top_margin_mm: 1.0       # extra Z clearance above stack
+
+  motor:
+    diameter_mm: 28.0
+    height_mm: 30.0
+
+  camera:
+    width_x_mm: 20.0
+    width_y_mm: 20.0
+    height_z_mm: 20.0
+    x_center_mm: 35.5
+    z_center_mm: 17.5
+    mount_wall_mm: 2.4                 # >= 1.6 mm min printed wall
+
+  gps:
+    diameter_mm: 28.0
+    height_mm: 12.0
+    mount_x_mm: -93.5                  # rear TPU mast behind battery keep-out & antenna
+    mount_y_mm: 0.0
+    mast_height_mm: 65.5               # top_plate top Z=34.5 -> puck platform Z=100.0
+    mast_od_mm: 8.0
+    mast_id_mm: 4.0
+    puck_plate_diameter_mm: 32.0
+    puck_plate_thickness_mm: 2.6
+
+  antenna:
+    length_mm: 55.0
+    diameter_mm: 10.0
+    mount_x_mm: -71.0                  # mounted on same rear TPU mast bracket behind battery
+    mount_y_mm: 0.0
+    holder_wall_mm: 2.2
+    holder_bore_mm: 6.7                # SMA bulkhead + 0.2 mm printed oversize
+
+  companion:
+    length_x_mm: 90.0
+    width_y_mm: 60.0
+    height_z_mm: 25.0
+    gap_below_clamp_mm: 3.0            # clamp bottom Z=-7 -> carrier Z=-10..-8 -> keepout Z=-35..-10
+
+  landing_foot:
+    height_mm: 37.0                    # arm bottom Z=-5 -> ground Z=-42 (clears companion Z=-35 by 7 mm)
+    outer_radius_mm: 20.0
+    wall_mm: 2.6
+    pad_diameter_mm: 16.0
+    pad_thickness_mm: 3.2
+
+  wiring:
+    arm_channel_width_mm: 5.0
+    arm_channel_height_mm: 3.0
+    power_zone_length_mm: 24.0
+    power_zone_width_mm: 16.0
+    power_zone_height_mm: 12.0
+
+# Export options
+export:
+  export_midsurfaces: true             # export CFRP plate mid-surfaces for Ansys shell meshing
+
+# Materials (densities in g/cm^3)
+materials:
+  cfrp:
+    name: "Carbon Fibre Reinforced Polymer (3K Twill)"
+    density_g_cm3: 1.55
+    # IMPORTANT: Supply allowable bending stress (MPa) from coupon tests or supplier datasheet.
+    # Leave null to skip the safety-factor PASS/FAIL check (reported as NOT RUN).
+    allowable_bending_stress_mpa: null
+  aluminium:
+    name: "Aluminium 6061-T6"
+    density_g_cm3: 2.70
+  petg:
+    name: "PETG / TPU (3D Printed)"
+    density_g_cm3: 1.27
+
+# Propulsion load for preliminary cantilever arm strength check
+propulsion:
+  max_thrust_per_motor_n: 14.0         # ~1.43 kgf peak thrust per 5" motor (typical 2306/2207 6S)
+
+# Lumped component masses (grams) and assumed positions relative to origin (mm)
+components:
+  - name: "motor_fr"
+    mass_g: 33.0
+    pos_mm: [79.55, -79.55, 15.0]
+  - name: "motor_fl"
+    mass_g: 33.0
+    pos_mm: [79.55, 79.55, 15.0]
+  - name: "motor_rl"
+    mass_g: 33.0
+    pos_mm: [-79.55, 79.55, 15.0]
+  - name: "motor_rr"
+    mass_g: 33.0
+    pos_mm: [-79.55, -79.55, 15.0]
+  - name: "esc_4in1"
+    mass_g: 15.0
+    pos_mm: [0.0, 0.0, 10.0]
+  - name: "flight_controller"
+    mass_g: 10.0
+    pos_mm: [0.0, 0.0, 21.0]
+  - name: "battery"
+    mass_g: 210.0
+    pos_mm: null                       # computed dynamically from battery x/y offset & riser height
+  - name: "camera"
+    mass_g: 8.5
+    pos_mm: [35.5, 0.0, 17.5]
+  - name: "gps"
+    mass_g: 12.0
+    pos_mm: [-93.5, 0.0, 106.0]
+  - name: "receiver"
+    mass_g: 2.5
+    pos_mm: [-22.0, 0.0, 15.0]
+  - name: "wiring_and_hardware"
+    mass_g: 28.0
+    pos_mm: [-8.0, 0.0, 10.0]
+
+# Verification & manufacturability limits
+checks:
+  interference_tol_mm3: 0.01           # maximum allowed boolean overlap volume for contact pairs
+  min_prop_clearance_mm: 5.0
+  min_gps_clearance_mm: 50.0
+  max_cg_offset_mm: 5.0                # max |CG_x| or |CG_y| from geometric centre (0, 0)
+  min_edge_distance_factor: 1.5        # hole-centre to plate-edge >= 1.5 * hole_diameter (>= 4.8 mm for M3)
+  min_printed_wall_mm: 1.6
+  printed_hole_oversize_mm: 0.2
+  min_edge_length_mm: 1.0              # no sliver edges < 1.0 mm on flat carbon plates
+  standoff_concentricity_tol_mm: 0.01  # bottom/top standoff hole alignment tolerance
+  auto_balance_cg: true                # shift battery.x_offset_mm if CG_x exceeds limit

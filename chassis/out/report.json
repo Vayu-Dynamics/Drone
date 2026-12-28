@@ -1,0 +1,1449 @@
+{
+  "project": {
+    "name": "Vayu 5-inch True-X Quadcopter Chassis",
+    "units": "mm"
+  },
+  "parameters": {
+    "project": {
+      "name": "Vayu 5-inch True-X Quadcopter Chassis",
+      "units": "mm"
+    },
+    "geometry": {
+      "prop_diameter_mm": 127.0,
+      "prop_thickness_mm": 10.0,
+      "motor_to_motor_diagonal_mm": 225.0,
+      "bottom_plate_thickness_mm": 2.5,
+      "clamp_plate_thickness_mm": 2.0,
+      "top_plate_thickness_mm": 2.0,
+      "top_plate_length_mm": 90.0,
+      "top_plate_width_mm": 46.0,
+      "top_plate_corner_radius_mm": 10.0,
+      "plate_inner_fillet_mm": 2.5,
+      "stack_primary_pattern_mm": 30.5,
+      "stack_secondary_pattern_mm": 20.0,
+      "m3_clearance_hole_mm": 3.2,
+      "companion_mount_x_mm": 58.0,
+      "companion_mount_y_mm": 49.0,
+      "companion_carrier_thickness_mm": 2.0,
+      "arm_thickness_mm": 5.0,
+      "arm_root_start_r_mm": 39.0,
+      "arm_root_end_r_mm": 68.0,
+      "arm_root_width_mm": 22.0,
+      "arm_beam_width_mm": 18.0,
+      "arm_bolt_positions_r_mm": [
+        48.0,
+        62.0
+      ],
+      "arm_motor_pad_radius_mm": 20.0,
+      "arm_corner_fillet_mm": 3.0,
+      "motor_pattern_inner_mm": 16.0,
+      "motor_pattern_outer_mm": 19.0,
+      "motor_center_hole_mm": 6.0,
+      "standoff_height_mm": 30.0,
+      "standoff_od_mm": 6.0,
+      "standoff_id_mm": 3.2,
+      "standoff_positions_xy_mm": [
+        [
+          24.5,
+          15.0
+        ],
+        [
+          24.5,
+          -15.0
+        ],
+        [
+          -24.5,
+          15.0
+        ],
+        [
+          -24.5,
+          -15.0
+        ]
+      ],
+      "battery": {
+        "length_mm": 105.0,
+        "width_mm": 38.0,
+        "height_mm": 30.0,
+        "margin_mm": 3.0,
+        "cable_exit_extra_mm": 8.0,
+        "x_offset_mm": 0.0,
+        "y_offset_mm": 0.0,
+        "riser_height_mm": 10.6,
+        "riser_wall_mm": 3.0,
+        "strap_slot_length_mm": 22.0,
+        "strap_slot_width_mm": 3.5,
+        "strap_slot_x_positions_mm": [
+          -30.0,
+          30.0
+        ]
+      },
+      "stack_keepout": {
+        "width_x_mm": 36.0,
+        "width_y_mm": 36.0,
+        "height_z_mm": 25.0,
+        "connector_margin_mm": 2.0,
+        "connector_top_margin_mm": 1.0
+      },
+      "motor": {
+        "diameter_mm": 28.0,
+        "height_mm": 30.0
+      },
+      "camera": {
+        "width_x_mm": 20.0,
+        "width_y_mm": 20.0,
+        "height_z_mm": 20.0,
+        "x_center_mm": 35.5,
+        "z_center_mm": 17.5,
+        "mount_wall_mm": 2.4
+      },
+      "gps": {
+        "diameter_mm": 28.0,
+        "height_mm": 12.0,
+        "mount_x_mm": -93.5,
+        "mount_y_mm": 0.0,
+        "mast_height_mm": 65.5,
+        "mast_od_mm": 8.0,
+        "mast_id_mm": 4.0,
+        "puck_plate_diameter_mm": 32.0,
+        "puck_plate_thickness_mm": 2.6
+      },
+      "antenna": {
+        "length_mm": 55.0,
+        "diameter_mm": 10.0,
+        "mount_x_mm": -71.0,
+        "mount_y_mm": 0.0,
+        "holder_wall_mm": 2.2,
+        "holder_bore_mm": 6.7
+      },
+      "companion": {
+        "length_x_mm": 90.0,
+        "width_y_mm": 60.0,
+        "height_z_mm": 25.0,
+        "gap_below_clamp_mm": 3.0
+      },
+      "landing_foot": {
+        "height_mm": 37.0,
+        "outer_radius_mm": 20.0,
+        "wall_mm": 2.6,
+        "pad_diameter_mm": 16.0,
+        "pad_thickness_mm": 3.2
+      },
+      "wiring": {
+        "arm_channel_width_mm": 5.0,
+        "arm_channel_height_mm": 3.0,
+        "power_zone_length_mm": 24.0,
+        "power_zone_width_mm": 16.0,
+        "power_zone_height_mm": 12.0
+      }
+    },
+    "export": {
+      "export_midsurfaces": true
+    },
+    "materials": {
+      "cfrp": {
+        "name": "Carbon Fibre Reinforced Polymer (3K Twill)",
+        "density_g_cm3": 1.55,
+        "allowable_bending_stress_mpa": null
+      },
+      "aluminium": {
+        "name": "Aluminium 6061-T6",
+        "density_g_cm3": 2.7
+      },
+      "petg": {
+        "name": "PETG / TPU (3D Printed)",
+        "density_g_cm3": 1.27
+      }
+    },
+    "propulsion": {
+      "max_thrust_per_motor_n": 14.0
+    },
+    "components": [
+      {
+        "name": "motor_fr",
+        "mass_g": 33.0,
+        "pos_mm": [
+          79.55,
+          -79.55,
+          15.0
+        ]
+      },
+      {
+        "name": "motor_fl",
+        "mass_g": 33.0,
+        "pos_mm": [
+          79.55,
+          79.55,
+          15.0
+        ]
+      },
+      {
+        "name": "motor_rl",
+        "mass_g": 33.0,
+        "pos_mm": [
+          -79.55,
+          79.55,
+          15.0
+        ]
+      },
+      {
+        "name": "motor_rr",
+        "mass_g": 33.0,
+        "pos_mm": [
+          -79.55,
+          -79.55,
+          15.0
+        ]
+      },
+      {
+        "name": "esc_4in1",
+        "mass_g": 15.0,
+        "pos_mm": [
+          0.0,
+          0.0,
+          10.0
+        ]
+      },
+      {
+        "name": "flight_controller",
+        "mass_g": 10.0,
+        "pos_mm": [
+          0.0,
+          0.0,
+          21.0
+        ]
+      },
+      {
+        "name": "battery",
+        "mass_g": 210.0,
+        "pos_mm": null
+      },
+      {
+        "name": "camera",
+        "mass_g": 8.5,
+        "pos_mm": [
+          35.5,
+          0.0,
+          17.5
+        ]
+      },
+      {
+        "name": "gps",
+        "mass_g": 12.0,
+        "pos_mm": [
+          -93.5,
+          0.0,
+          106.0
+        ]
+      },
+      {
+        "name": "receiver",
+        "mass_g": 2.5,
+        "pos_mm": [
+          -22.0,
+          0.0,
+          15.0
+        ]
+      },
+      {
+        "name": "wiring_and_hardware",
+        "mass_g": 28.0,
+        "pos_mm": [
+          -8.0,
+          0.0,
+          10.0
+        ]
+      }
+    ],
+    "checks": {
+      "interference_tol_mm3": 0.01,
+      "min_prop_clearance_mm": 5.0,
+      "min_gps_clearance_mm": 50.0,
+      "max_cg_offset_mm": 5.0,
+      "min_edge_distance_factor": 1.5,
+      "min_printed_wall_mm": 1.6,
+      "printed_hole_oversize_mm": 0.2,
+      "min_edge_length_mm": 1.0,
+      "standoff_concentricity_tol_mm": 0.01,
+      "auto_balance_cg": true
+    }
+  },
+  "assumptions": [
+    "Coordinate system: +X forward (camera), +Y left, +Z up; bottom face of bottom_plate at Z = 0 mm.",
+    "Motor-to-motor diagonal is 225 mm (True-X), placing motors at (+/-79.55, +/-79.55) mm.",
+    "Double-shear arm retention: 4 replaceable 5 mm CFRP arms (Z = -5..0 mm) are sandwiched between bottom_plate (2.5 mm) and lower clamp_plate (2.0 mm) with 2x M3 bolts at r = 48 and 62 mm.",
+    "Companion computer (90x60x25 mm) sits on an isolated 2.0 mm companion_carrier plate beneath the clamp_plate with exact Raspberry Pi 5 (58x49 mm) mounting holes; zero orphan holes exist on bottom_plate or top_plate.",
+    "Top plate is a clean analytic 90x46 mm rounded rectangle (R10 mm tangent arcs, no cantilevered tail) with symmetric battery strap slots at X = +/-30 mm (60 mm spacing, 22x3.5 mm rounded ends).",
+    "All standoff holes match identically between bottom_plate and top_plate at (+/-24.5, +/-15.0) mm.",
+    "Dedicated 3D-printed TPU/PETG rear gps_antenna_mast bolts to top_plate rear, sweeps beneath KEEPOUT_BATTERY, holds antenna collar at X = -71.0 mm and GPS puck at (-93.5, 0.0, 100.1..112.1) mm.",
+    "Battery riser (10.6 mm PETG) elevates the 105x38x30 mm battery to Z = 45.1..75.1 mm so KEEPOUT_BATTERY clears the 5-inch prop discs (Z = 30..40 mm) vertically by >= 5 mm.",
+    "Repeated parts (arms, standoffs, landing feet) are built once in local origin frames and placed in the STEP AP214 assembly via cq.Location transforms."
+  ],
+  "not_modelled": [
+    "Screw threads inside aluminium standoffs (smooth tubular sleeves, ID 3.2 mm).",
+    "Fasteners (M3/M2 screws, nuts, washers, heat-set inserts) and battery straps.",
+    "Individual carbon-fibre ply layup/anisotropy (isotropic bulk density used).",
+    "Wires, connectors, PCBs, motors, propellers, camera optics, GPS internals \u2014 reserved as KEEPOUT_* volumes.",
+    "Non-structural TPU/PETG mounts and cosmetic fillets < 1.5 mm are omitted from analysis_copy.step for Ansys Student meshing."
+  ],
+  "previews": [
+    "preview_iso.png",
+    "preview_top.png"
+  ],
+  "checks": {
+    "solid_validity": {
+      "name": "solid_validity",
+      "status": "PASS",
+      "count": 34,
+      "failed_count": 0,
+      "details": [
+        {
+          "name": "bottom_plate",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 18148.6693,
+          "status": "PASS"
+        },
+        {
+          "name": "clamp_plate",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 14475.0841,
+          "status": "PASS"
+        },
+        {
+          "name": "top_plate",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 7577.6057,
+          "status": "PASS"
+        },
+        {
+          "name": "companion_carrier",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 9386.1027,
+          "status": "PASS"
+        },
+        {
+          "name": "arm_fr",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 12043.6651,
+          "status": "PASS"
+        },
+        {
+          "name": "landing_foot_fr",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 7646.3601,
+          "status": "PASS"
+        },
+        {
+          "name": "arm_fl",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 12043.6651,
+          "status": "PASS"
+        },
+        {
+          "name": "landing_foot_fl",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 7646.3601,
+          "status": "PASS"
+        },
+        {
+          "name": "arm_rl",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 12043.6651,
+          "status": "PASS"
+        },
+        {
+          "name": "landing_foot_rl",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 7646.3601,
+          "status": "PASS"
+        },
+        {
+          "name": "arm_rr",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 12043.6651,
+          "status": "PASS"
+        },
+        {
+          "name": "landing_foot_rr",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 7646.3601,
+          "status": "PASS"
+        },
+        {
+          "name": "standoff_fl",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 606.9557,
+          "status": "PASS"
+        },
+        {
+          "name": "standoff_fr",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 606.9557,
+          "status": "PASS"
+        },
+        {
+          "name": "standoff_rl",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 606.9557,
+          "status": "PASS"
+        },
+        {
+          "name": "standoff_rr",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 606.9557,
+          "status": "PASS"
+        },
+        {
+          "name": "battery_riser",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 10625.9343,
+          "status": "PASS"
+        },
+        {
+          "name": "camera_mount",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 3117.7536,
+          "status": "PASS"
+        },
+        {
+          "name": "gps_antenna_mast",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 9461.5518,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_STACK",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 41600.0,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_BATTERY",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 172788.0,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_MOTOR_fr",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 18472.5648,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_PROP_fr",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 126676.8698,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_MOTOR_fl",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 18472.5648,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_PROP_fl",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 126676.8698,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_MOTOR_rl",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 18472.5648,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_PROP_rl",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 126676.8698,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_MOTOR_rr",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 18472.5648,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_PROP_rr",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 126676.8698,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_CAMERA",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 8000.0,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_GPS",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 7389.0259,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_ANTENNA",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 4319.6899,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_COMPANION",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 135000.0,
+          "status": "PASS"
+        },
+        {
+          "name": "KEEPOUT_WIRING_POWER",
+          "valid": true,
+          "closed": true,
+          "volume_mm3": 4608.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    "interference": {
+      "name": "interference",
+      "status": "PASS",
+      "tolerance_mm3": 0.01,
+      "allowed_contact_pairs": [
+        [
+          "arm_fr",
+          "bottom_plate"
+        ],
+        [
+          "arm_fl",
+          "bottom_plate"
+        ],
+        [
+          "arm_rl",
+          "bottom_plate"
+        ],
+        [
+          "arm_rr",
+          "bottom_plate"
+        ],
+        [
+          "arm_fr",
+          "clamp_plate"
+        ],
+        [
+          "arm_fl",
+          "clamp_plate"
+        ],
+        [
+          "arm_rl",
+          "clamp_plate"
+        ],
+        [
+          "arm_rr",
+          "clamp_plate"
+        ],
+        [
+          "standoff_fl",
+          "bottom_plate"
+        ],
+        [
+          "standoff_fr",
+          "bottom_plate"
+        ],
+        [
+          "standoff_rl",
+          "bottom_plate"
+        ],
+        [
+          "standoff_rr",
+          "bottom_plate"
+        ],
+        [
+          "standoff_fl",
+          "top_plate"
+        ],
+        [
+          "standoff_fr",
+          "top_plate"
+        ],
+        [
+          "standoff_rl",
+          "top_plate"
+        ],
+        [
+          "standoff_rr",
+          "top_plate"
+        ],
+        [
+          "battery_riser",
+          "top_plate"
+        ],
+        [
+          "camera_mount",
+          "bottom_plate"
+        ],
+        [
+          "camera_mount",
+          "top_plate"
+        ],
+        [
+          "gps_antenna_mast",
+          "top_plate"
+        ],
+        [
+          "landing_foot_fr",
+          "arm_fr"
+        ],
+        [
+          "landing_foot_fl",
+          "arm_fl"
+        ],
+        [
+          "landing_foot_rl",
+          "arm_rl"
+        ],
+        [
+          "landing_foot_rr",
+          "arm_rr"
+        ]
+      ],
+      "contact_pairs_checked": [
+        {
+          "a": "bottom_plate",
+          "b": "arm_fr",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "bottom_plate",
+          "b": "arm_fl",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "bottom_plate",
+          "b": "arm_rl",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "bottom_plate",
+          "b": "arm_rr",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "bottom_plate",
+          "b": "standoff_fl",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "bottom_plate",
+          "b": "standoff_fr",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "bottom_plate",
+          "b": "standoff_rl",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "bottom_plate",
+          "b": "standoff_rr",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "bottom_plate",
+          "b": "camera_mount",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "clamp_plate",
+          "b": "arm_fr",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "clamp_plate",
+          "b": "arm_fl",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "clamp_plate",
+          "b": "arm_rl",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "clamp_plate",
+          "b": "arm_rr",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "top_plate",
+          "b": "standoff_fl",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "top_plate",
+          "b": "standoff_fr",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "top_plate",
+          "b": "standoff_rl",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "top_plate",
+          "b": "standoff_rr",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "top_plate",
+          "b": "battery_riser",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "top_plate",
+          "b": "camera_mount",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "top_plate",
+          "b": "gps_antenna_mast",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "arm_fr",
+          "b": "landing_foot_fr",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "arm_fl",
+          "b": "landing_foot_fl",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "arm_rl",
+          "b": "landing_foot_rl",
+          "overlap_mm3": 0.0
+        },
+        {
+          "a": "arm_rr",
+          "b": "landing_foot_rr",
+          "overlap_mm3": 0.0
+        }
+      ],
+      "failures": []
+    },
+    "clearance": {
+      "name": "clearance",
+      "status": "PASS",
+      "min_prop_clearance_required_mm": 5.0,
+      "min_prop_to_arm_or_body_mm": 6.584,
+      "min_prop_to_prop_mm": 32.099,
+      "min_prop_to_battery_keepout_mm": 5.2,
+      "closest_prop_to_part": [
+        {
+          "prop": "KEEPOUT_PROP_fl",
+          "part": "top_plate",
+          "distance_mm": 6.584
+        },
+        {
+          "prop": "KEEPOUT_PROP_fr",
+          "part": "top_plate",
+          "distance_mm": 6.584
+        },
+        {
+          "prop": "KEEPOUT_PROP_rl",
+          "part": "top_plate",
+          "distance_mm": 6.584
+        },
+        {
+          "prop": "KEEPOUT_PROP_rr",
+          "part": "top_plate",
+          "distance_mm": 6.584
+        },
+        {
+          "prop": "KEEPOUT_PROP_rl",
+          "part": "gps_antenna_mast",
+          "distance_mm": 8.05
+        },
+        {
+          "prop": "KEEPOUT_PROP_rr",
+          "part": "gps_antenna_mast",
+          "distance_mm": 8.05
+        },
+        {
+          "prop": "KEEPOUT_PROP_fl",
+          "part": "camera_mount",
+          "distance_mm": 13.66
+        },
+        {
+          "prop": "KEEPOUT_PROP_fr",
+          "part": "camera_mount",
+          "distance_mm": 13.66
+        }
+      ],
+      "prop_to_prop": [
+        {
+          "a": "KEEPOUT_PROP_fl",
+          "b": "KEEPOUT_PROP_fr",
+          "distance_mm": 32.099
+        },
+        {
+          "a": "KEEPOUT_PROP_fl",
+          "b": "KEEPOUT_PROP_rl",
+          "distance_mm": 32.099
+        },
+        {
+          "a": "KEEPOUT_PROP_fl",
+          "b": "KEEPOUT_PROP_rr",
+          "distance_mm": 98.0
+        },
+        {
+          "a": "KEEPOUT_PROP_fr",
+          "b": "KEEPOUT_PROP_rl",
+          "distance_mm": 98.0
+        },
+        {
+          "a": "KEEPOUT_PROP_fr",
+          "b": "KEEPOUT_PROP_rr",
+          "distance_mm": 32.099
+        },
+        {
+          "a": "KEEPOUT_PROP_rl",
+          "b": "KEEPOUT_PROP_rr",
+          "distance_mm": 32.099
+        }
+      ],
+      "min_gps_clearance_required_mm": 50.0,
+      "min_gps_to_motor_or_wiring_mm": 87.658,
+      "gps_details": [
+        {
+          "target": "KEEPOUT_MOTOR_fl",
+          "distance_mm": 176.897
+        },
+        {
+          "target": "KEEPOUT_MOTOR_fr",
+          "distance_mm": 176.897
+        },
+        {
+          "target": "KEEPOUT_MOTOR_rl",
+          "distance_mm": 87.658
+        },
+        {
+          "target": "KEEPOUT_MOTOR_rr",
+          "distance_mm": 87.658
+        },
+        {
+          "target": "KEEPOUT_WIRING_POWER",
+          "distance_mm": 91.746
+        }
+      ]
+    },
+    "mass_and_cg": {
+      "name": "mass_and_cg",
+      "status": "PASS",
+      "total_mass_g": 644.4,
+      "chassis_mass_g": 226.4,
+      "components_mass_g": 418.0,
+      "cg_mm": [
+        -2.978,
+        -0.0,
+        26.984
+      ],
+      "cg_offset_xy_mm": 2.978,
+      "max_cg_offset_limit_mm": 5.0,
+      "battery_position_mm": [
+        0.0,
+        0.0,
+        60.1
+      ],
+      "mass_table": [
+        {
+          "name": "bottom_plate",
+          "category": "chassis",
+          "material": "cfrp",
+          "volume_mm3": 18148.67,
+          "mass_g": 28.13,
+          "cg_mm": [
+            0.0,
+            0.0,
+            1.25
+          ]
+        },
+        {
+          "name": "clamp_plate",
+          "category": "chassis",
+          "material": "cfrp",
+          "volume_mm3": 14475.08,
+          "mass_g": 22.436,
+          "cg_mm": [
+            0.0,
+            0.0,
+            -6.0
+          ]
+        },
+        {
+          "name": "top_plate",
+          "category": "chassis",
+          "material": "cfrp",
+          "volume_mm3": 7577.61,
+          "mass_g": 11.745,
+          "cg_mm": [
+            -0.0,
+            -0.0,
+            33.5
+          ]
+        },
+        {
+          "name": "companion_carrier",
+          "category": "chassis",
+          "material": "cfrp",
+          "volume_mm3": 9386.1,
+          "mass_g": 14.548,
+          "cg_mm": [
+            0.0,
+            0.0,
+            -11.0
+          ]
+        },
+        {
+          "name": "arm_fr",
+          "category": "chassis",
+          "material": "cfrp",
+          "volume_mm3": 12043.67,
+          "mass_g": 18.668,
+          "cg_mm": [
+            63.62,
+            -63.62,
+            -2.5
+          ]
+        },
+        {
+          "name": "landing_foot_fr",
+          "category": "chassis",
+          "material": "petg",
+          "volume_mm3": 7646.36,
+          "mass_g": 9.711,
+          "cg_mm": [
+            79.55,
+            -79.55,
+            -18.01
+          ]
+        },
+        {
+          "name": "arm_fl",
+          "category": "chassis",
+          "material": "cfrp",
+          "volume_mm3": 12043.67,
+          "mass_g": 18.668,
+          "cg_mm": [
+            63.62,
+            63.62,
+            -2.5
+          ]
+        },
+        {
+          "name": "landing_foot_fl",
+          "category": "chassis",
+          "material": "petg",
+          "volume_mm3": 7646.36,
+          "mass_g": 9.711,
+          "cg_mm": [
+            79.55,
+            79.55,
+            -18.01
+          ]
+        },
+        {
+          "name": "arm_rl",
+          "category": "chassis",
+          "material": "cfrp",
+          "volume_mm3": 12043.67,
+          "mass_g": 18.668,
+          "cg_mm": [
+            -63.62,
+            63.62,
+            -2.5
+          ]
+        },
+        {
+          "name": "landing_foot_rl",
+          "category": "chassis",
+          "material": "petg",
+          "volume_mm3": 7646.36,
+          "mass_g": 9.711,
+          "cg_mm": [
+            -79.55,
+            79.55,
+            -18.01
+          ]
+        },
+        {
+          "name": "arm_rr",
+          "category": "chassis",
+          "material": "cfrp",
+          "volume_mm3": 12043.67,
+          "mass_g": 18.668,
+          "cg_mm": [
+            -63.62,
+            -63.62,
+            -2.5
+          ]
+        },
+        {
+          "name": "landing_foot_rr",
+          "category": "chassis",
+          "material": "petg",
+          "volume_mm3": 7646.36,
+          "mass_g": 9.711,
+          "cg_mm": [
+            -79.55,
+            -79.55,
+            -18.01
+          ]
+        },
+        {
+          "name": "standoff_fl",
+          "category": "chassis",
+          "material": "aluminium",
+          "volume_mm3": 606.96,
+          "mass_g": 1.639,
+          "cg_mm": [
+            24.5,
+            15.0,
+            17.5
+          ]
+        },
+        {
+          "name": "standoff_fr",
+          "category": "chassis",
+          "material": "aluminium",
+          "volume_mm3": 606.96,
+          "mass_g": 1.639,
+          "cg_mm": [
+            24.5,
+            -15.0,
+            17.5
+          ]
+        },
+        {
+          "name": "standoff_rl",
+          "category": "chassis",
+          "material": "aluminium",
+          "volume_mm3": 606.96,
+          "mass_g": 1.639,
+          "cg_mm": [
+            -24.5,
+            15.0,
+            17.5
+          ]
+        },
+        {
+          "name": "standoff_rr",
+          "category": "chassis",
+          "material": "aluminium",
+          "volume_mm3": 606.96,
+          "mass_g": 1.639,
+          "cg_mm": [
+            -24.5,
+            -15.0,
+            17.5
+          ]
+        },
+        {
+          "name": "battery_riser",
+          "category": "chassis",
+          "material": "petg",
+          "volume_mm3": 10625.93,
+          "mass_g": 13.495,
+          "cg_mm": [
+            0.0,
+            0.0,
+            41.67
+          ]
+        },
+        {
+          "name": "camera_mount",
+          "category": "chassis",
+          "material": "petg",
+          "volume_mm3": 3117.75,
+          "mass_g": 3.96,
+          "cg_mm": [
+            35.5,
+            0.0,
+            17.5
+          ]
+        },
+        {
+          "name": "gps_antenna_mast",
+          "category": "chassis",
+          "material": "petg",
+          "volume_mm3": 9461.55,
+          "mass_g": 12.016,
+          "cg_mm": [
+            -79.93,
+            -0.0,
+            57.89
+          ]
+        },
+        {
+          "name": "motor_fr",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 33.0,
+          "cg_mm": [
+            79.55,
+            -79.55,
+            15.0
+          ]
+        },
+        {
+          "name": "motor_fl",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 33.0,
+          "cg_mm": [
+            79.55,
+            79.55,
+            15.0
+          ]
+        },
+        {
+          "name": "motor_rl",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 33.0,
+          "cg_mm": [
+            -79.55,
+            79.55,
+            15.0
+          ]
+        },
+        {
+          "name": "motor_rr",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 33.0,
+          "cg_mm": [
+            -79.55,
+            -79.55,
+            15.0
+          ]
+        },
+        {
+          "name": "esc_4in1",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 15.0,
+          "cg_mm": [
+            0.0,
+            0.0,
+            10.0
+          ]
+        },
+        {
+          "name": "flight_controller",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 10.0,
+          "cg_mm": [
+            0.0,
+            0.0,
+            21.0
+          ]
+        },
+        {
+          "name": "battery",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 210.0,
+          "cg_mm": [
+            0.0,
+            0.0,
+            60.1
+          ]
+        },
+        {
+          "name": "camera",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 8.5,
+          "cg_mm": [
+            35.5,
+            0.0,
+            17.5
+          ]
+        },
+        {
+          "name": "gps",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 12.0,
+          "cg_mm": [
+            -93.5,
+            0.0,
+            106.0
+          ]
+        },
+        {
+          "name": "receiver",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 2.5,
+          "cg_mm": [
+            -22.0,
+            0.0,
+            15.0
+          ]
+        },
+        {
+          "name": "wiring_and_hardware",
+          "category": "component",
+          "material": "lumped",
+          "volume_mm3": null,
+          "mass_g": 28.0,
+          "cg_mm": [
+            -8.0,
+            0.0,
+            10.0
+          ]
+        }
+      ]
+    },
+    "arm_strength": {
+      "name": "arm_strength",
+      "max_thrust_per_motor_n": 14.0,
+      "cantilever_length_mm": 50.5,
+      "arm_section_width_mm": 18.0,
+      "arm_section_thickness_mm": 5.0,
+      "second_moment_I_mm4": 187.5,
+      "root_bending_moment_nmm": 707.0,
+      "bending_stress_mpa": 9.427,
+      "allowable_bending_stress_mpa": null,
+      "safety_factor": null,
+      "status": "NOT RUN",
+      "reason": "materials.cfrp.allowable_bending_stress_mpa is not supplied in config.yaml. Provide coupon test or supplier datasheet value before relying on strength pass/fail."
+    },
+    "manufacturability": {
+      "name": "manufacturability",
+      "status": "PASS",
+      "printed_walls_mm": {
+        "battery_riser_wall_mm": 3.0,
+        "camera_mount_wall_mm": 2.4,
+        "gps_mast_wall_mm": 2.0,
+        "gps_puck_thickness_mm": 2.6,
+        "antenna_holder_wall_mm": 2.2,
+        "landing_foot_wall_mm": 2.6,
+        "landing_foot_pad_thickness_mm": 3.2
+      },
+      "items": [
+        {
+          "check": "top_plate_standoff_edge_distance_mm",
+          "actual": 8.0,
+          "required_min": 4.8,
+          "status": "PASS"
+        },
+        {
+          "check": "top_plate_slot_to_standoff_wall_mm",
+          "actual": 4.607,
+          "required_min": 4.5,
+          "status": "PASS"
+        },
+        {
+          "check": "arm_motor_19x19_edge_distance_mm",
+          "actual": 6.565,
+          "required_min": 4.8,
+          "status": "PASS"
+        },
+        {
+          "check": "arm_root_bolt_edge_distance_mm",
+          "actual": 8.5,
+          "required_min": 4.8,
+          "status": "PASS"
+        },
+        {
+          "check": "min_printed_wall_thickness_mm",
+          "actual": 2.0,
+          "required_min": 1.6,
+          "status": "PASS"
+        },
+        {
+          "check": "printed_m3_hole_oversize_mm",
+          "actual": 0.2,
+          "required_min": 0.2,
+          "status": "PASS"
+        },
+        {
+          "check": "plate_internal_corner_fillet_mm",
+          "actual": 2.5,
+          "required_min": 2.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    "cad_hygiene": {
+      "name": "cad_hygiene",
+      "status": "PASS",
+      "min_edge_length_mm": 1.0,
+      "total_slivers": 0,
+      "total_bspline_faces": 0,
+      "details": [
+        {
+          "part": "bottom_plate",
+          "edges": 144,
+          "slivers": 0,
+          "bspline_edges": 0,
+          "faces": 50,
+          "bspline_faces": 0,
+          "status": "PASS"
+        },
+        {
+          "part": "clamp_plate",
+          "edges": 120,
+          "slivers": 0,
+          "bspline_edges": 0,
+          "faces": 42,
+          "bspline_faces": 0,
+          "status": "PASS"
+        },
+        {
+          "part": "top_plate",
+          "edges": 84,
+          "slivers": 0,
+          "bspline_edges": 0,
+          "faces": 30,
+          "bspline_faces": 0,
+          "status": "PASS"
+        },
+        {
+          "part": "companion_carrier",
+          "edges": 60,
+          "slivers": 0,
+          "bspline_edges": 0,
+          "faces": 22,
+          "bspline_faces": 0,
+          "status": "PASS"
+        },
+        {
+          "part": "arm_fr",
+          "edges": 27,
+          "slivers": 0,
+          "bspline_edges": 0,
+          "faces": 11,
+          "bspline_faces": 0,
+          "status": "PASS"
+        },
+        {
+          "part": "arm_fl",
+          "edges": 27,
+          "slivers": 0,
+          "bspline_edges": 0,
+          "faces": 11,
+          "bspline_faces": 0,
+          "status": "PASS"
+        },
+        {
+          "part": "arm_rl",
+          "edges": 27,
+          "slivers": 0,
+          "bspline_edges": 0,
+          "faces": 11,
+          "bspline_faces": 0,
+          "status": "PASS"
+        },
+        {
+          "part": "arm_rr",
+          "edges": 27,
+          "slivers": 0,
+          "bspline_edges": 0,
+          "faces": 11,
+          "bspline_faces": 0,
+          "status": "PASS"
+        }
+      ]
+    },
+    "standoff_concentricity": {
+      "name": "standoff_concentricity",
+      "status": "PASS",
+      "tolerance_mm": 0.01,
+      "max_error_mm": 0.0,
+      "pairs": [
+        {
+          "expected_xy": [
+            24.5,
+            15.0
+          ],
+          "bottom_plate_err_mm": 0.0,
+          "top_plate_err_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "expected_xy": [
+            24.5,
+            -15.0
+          ],
+          "bottom_plate_err_mm": 0.0,
+          "top_plate_err_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "expected_xy": [
+            -24.5,
+            15.0
+          ],
+          "bottom_plate_err_mm": 0.0,
+          "top_plate_err_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "expected_xy": [
+            -24.5,
+            -15.0
+          ],
+          "bottom_plate_err_mm": 0.0,
+          "top_plate_err_mm": 0.0,
+          "status": "PASS"
+        }
+      ]
+    }
+  }
+}
